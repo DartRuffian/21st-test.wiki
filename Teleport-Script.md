@@ -15,7 +15,7 @@ this addAction ["Open Door", {
     titleText [nil, "BLACK OUT"];
     playSound3D ["\ls\core\addons\sounds\props\door_open.wss", _door];
     [{
-        params ["_door", "_caller", "_target"];
+        params ["_caller", "_target"];
         _caller setDir (getDir _target);
         _caller setPosASL (getPosASL _target);
 
@@ -23,6 +23,6 @@ this addAction ["Open Door", {
             playSound3D ["\ls\core\addons\sounds\props\door_close.wss", _this];
             titleText [nil, "BLACK IN"];
         }, _target, 1] call CBA_fnc_waitAndExecute;
-    }, [_door, _caller, _target], 2] call CBA_fnc_waitAndExecute;
+    }, [_caller, _target], 2] call CBA_fnc_waitAndExecute;
 }, nil, 0, true, true, "", "true", 5];
 ```
