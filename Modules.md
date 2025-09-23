@@ -15,6 +15,10 @@ You can plan out "chapters" by using the Eden Module, go to the [21st] Modules c
 <img src="https://github.com/DartRuffian/21st-test/blob/main/20250923133032_1.jpg?raw=true" width="600"/>
 </div>
 
+Once you've set the title and duration, press OK to save your changes. Then go to the Triggers tab (F3) and place a trigger (use the 10x10x10 m one if you haven't used them before). Double click the trigger and set the Activation to "Any Player". Press OK to close the menu. Right click the trigger, hover over "Connect", select "Sync To", and then left click on the module you placed.
+
+Now when the trigger activates, the module will activate and create the effect. If you're more experienced with triggers, any trigger activation will work, meaning you can connect the effect to radio channels, when BLUFOR controls an area, etc.
+
 ### Zeus
 To create the effect in Zeus, go to the [21st] Modules category and select the "Create Cinema Borders" module. Placing the module will bring up a menu where you enter the title and duration. Pressing OK will create the effect for all players.
 <div align="center">
