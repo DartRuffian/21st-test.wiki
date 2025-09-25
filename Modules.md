@@ -5,8 +5,7 @@
 
 There's two ways to create the cinema border effect, with a module or from a script. There are two configurable parts of it, the title and the duration.
 
-## Modules
-### Eden
+## Eden
 You can plan out "chapters" by using the Eden Module, go to the [21st] Modules category and select the "Create Cinema Borders" module. Place the module, double click it, and scroll down to see the parameters. You can set the title, duration, and whether it is global or not. By default, only players within the module's area will receive the effect when the module is activated. Checking "Run Globally" will make all players receive the effect.
 
 **<u>If you make it global, do not forget the make the trigger that activates it Server Only!</u>** By default each player gets their own version of every trigger. Leaving Server Only off means that the first time every player walks into the trigger, every player will get the effect.
@@ -19,7 +18,7 @@ Once you've set the title and duration, press OK to save your changes. Then go t
 
 Now when the trigger activates, the module will activate and create the effect. If you're more experienced with triggers, any trigger activation will work, meaning you can connect the effect to radio channels, when BLUFOR controls an area, etc.
 
-### Zeus
+## Zeus
 To create the effect in Zeus, go to the [21st] Modules category and select the "Create Cinema Borders" module. Placing the module will bring up a menu where you enter the title and duration. Pressing OK will create the effect for all players.
 <div align="center">
 <img src="https://github.com/DartRuffian/21st-test/blob/main/20250923132948_1.jpg?raw=true" width="600"/>
